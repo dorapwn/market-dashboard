@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T15:38:13.762Z",
+  "updated": "2026-12-05T18:48:12.528Z",
   "count": 14,
   "fundamentals": {
     "AAPL": {
@@ -57,21 +57,9 @@
           "date": "2026-09-30",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 8.72,
-          "date": "2026-06-30",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 14778629000,
-          "date": "2026-06-30",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 5072894092560,
-          "date": "2026-11-23",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -118,28 +106,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 6.13,
-            "date": "2023-09-30",
-            "currency": "USD"
-          },
-          {
-            "value": 6.08,
-            "date": "2024-09-30",
-            "currency": "USD"
-          },
-          {
-            "value": 7.46,
-            "date": "2025-09-30",
-            "currency": "USD"
-          },
-          {
-            "value": 8.98,
-            "date": "2026-09-30",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -219,21 +186,9 @@
           "date": "2026-09-30",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 19.15,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 7448000000,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 3657400816860,
-          "date": "2026-11-23",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -280,28 +235,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 9.68,
-            "date": "2023-06-30",
-            "currency": "USD"
-          },
-          {
-            "value": 11.8,
-            "date": "2024-06-30",
-            "currency": "USD"
-          },
-          {
-            "value": 13.64,
-            "date": "2025-06-30",
-            "currency": "USD"
-          },
-          {
-            "value": 17.95,
-            "date": "2026-06-30",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -381,21 +315,9 @@
           "date": "2026-10-31",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 9.31,
-          "date": "2026-10-31",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 24322750000,
-          "date": "2026-10-31",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 3985462350000,
-          "date": "2026-11-23",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -442,28 +364,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 0.174,
-            "date": "2023-01-31",
-            "currency": "USD"
-          },
-          {
-            "value": 1.19,
-            "date": "2024-01-31",
-            "currency": "USD"
-          },
-          {
-            "value": 2.94,
-            "date": "2025-01-31",
-            "currency": "USD"
-          },
-          {
-            "value": 4.9,
-            "date": "2026-01-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -543,21 +444,9 @@
           "date": "2026-09-30",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 19.15,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 12300500000,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 3453799370000,
-          "date": "2026-11-23",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -604,28 +493,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 4.56,
-            "date": "2022-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 5.8,
-            "date": "2023-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 8.04,
-            "date": "2024-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 10.81,
-            "date": "2025-12-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -705,21 +573,9 @@
           "date": "2026-09-30",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 12.37,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 10893000000,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 2668898796686,
-          "date": "2026-11-20",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -766,28 +622,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": -0.27,
-            "date": "2022-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 2.9,
-            "date": "2023-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 5.53,
-            "date": "2024-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 7.17,
-            "date": "2025-12-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -867,21 +702,9 @@
           "date": "2026-09-30",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 29.31,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 2566500000,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 1433642344332,
-          "date": "2026-11-20",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -928,28 +751,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 8.59,
-            "date": "2022-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 14.87,
-            "date": "2023-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 23.86,
-            "date": "2024-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 23.49,
-            "date": "2025-12-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -1029,21 +831,9 @@
           "date": "2026-09-30",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 0.91,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 3540000000,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 1523630077865,
-          "date": "2026-11-23",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -1090,28 +880,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 3.62,
-            "date": "2022-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 4.31,
-            "date": "2023-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 2.04,
-            "date": "2024-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 1.08,
-            "date": "2025-12-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -1191,21 +960,9 @@
           "date": "2026-07-31",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 7.84,
-          "date": "2026-07-31",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 4885250000,
-          "date": "2026-07-31",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 1496771644170,
-          "date": "2026-11-23",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -1252,28 +1009,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 2.653,
-            "date": "2022-10-31",
-            "currency": "USD"
-          },
-          {
-            "value": 3.298,
-            "date": "2023-10-31",
-            "currency": "USD"
-          },
-          {
-            "value": 1.23,
-            "date": "2024-10-31",
-            "currency": "USD"
-          },
-          {
-            "value": 4.77,
-            "date": "2025-10-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -1353,21 +1089,9 @@
           "date": "2026-09-30",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 4.61,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 1654750000,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 750506034732,
-          "date": "2026-11-23",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -1414,28 +1138,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 0.84,
-            "date": "2022-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 0.53,
-            "date": "2023-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 1,
-            "date": "2024-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 2.65,
-            "date": "2025-12-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -1515,21 +1218,9 @@
           "date": "2026-09-30",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 3.46,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 4267703500,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 238577534964,
-          "date": "2026-11-23",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -1576,28 +1267,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 0.995,
-            "date": "2022-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 1.203,
-            "date": "2023-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 1.983,
-            "date": "2024-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 2.53,
-            "date": "2025-12-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -1677,21 +1347,9 @@
           "date": "2026-07-31",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 10.92,
-          "date": "2026-07-31",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 895500000,
-          "date": "2026-07-31",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 148650260000,
-          "date": "2026-11-20",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -1738,28 +1396,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 0.21,
-            "date": "2023-01-31",
-            "currency": "USD"
-          },
-          {
-            "value": 4.2,
-            "date": "2024-01-31",
-            "currency": "USD"
-          },
-          {
-            "value": 6.36,
-            "date": "2025-01-31",
-            "currency": "USD"
-          },
-          {
-            "value": 7.8,
-            "date": "2026-01-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -1839,21 +1476,9 @@
           "date": "2026-09-30",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 1.42,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 2571840500,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 383977517455,
-          "date": "2026-11-23",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -1900,28 +1525,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": -0.180263,
-            "date": "2022-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 0.090131,
-            "date": "2023-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 0.190277,
-            "date": "2024-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 0.63,
-            "date": "2025-12-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -1977,21 +1581,9 @@
           "currency": "USD"
         },
         "capex": null,
-        "dilutedEps": {
-          "value": 23.84,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 2709425000,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 840925307119,
-          "date": "2026-11-23",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -2038,28 +1630,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 12.09,
-            "date": "2022-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 16.23,
-            "date": "2023-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 19.75,
-            "date": "2024-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 20.02,
-            "date": "2025-12-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
@@ -2139,21 +1710,9 @@
           "date": "2026-09-30",
           "currency": "USD"
         },
-        "dilutedEps": {
-          "value": 9.72,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "dilutedShares": {
-          "value": 4188000000,
-          "date": "2026-09-30",
-          "currency": "USD"
-        },
-        "marketCap": {
-          "value": 640030001463,
-          "date": "2026-11-23",
-          "currency": "USD"
-        }
+        "dilutedEps": null,
+        "dilutedShares": null,
+        "marketCap": null
       },
       "annual": {
         "revenue": [
@@ -2200,28 +1759,7 @@
             "currency": "USD"
           }
         ],
-        "dilutedEps": [
-          {
-            "value": 13.26,
-            "date": "2022-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 8.89,
-            "date": "2023-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 7.84,
-            "date": "2024-12-31",
-            "currency": "USD"
-          },
-          {
-            "value": 6.7,
-            "date": "2025-12-31",
-            "currency": "USD"
-          }
-        ]
+        "dilutedEps": []
       },
       "quarterly": {
         "totalAssets": {
