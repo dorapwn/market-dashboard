@@ -10122,5 +10122,5 @@
   }
  ],
  "source": "wikipedia(GICS) + yahoo(spark, timeseries)",
- "updated": "2026-12-05T18:48:55Z"
+ "updated": "2026-12-06T01:00:17Z"
 }
