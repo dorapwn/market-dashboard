@@ -45,7 +45,7 @@
    "changePct": -3.6629,
    "group": "tech",
    "industry": "Systems Software",
-   "marketCap": 3342795616800,
+   "marketCap": 3342150000000,
    "name": "Microsoft",
    "price": 450.0,
    "sector": "Information Technology",
@@ -2642,6 +2642,16 @@
    "symbol": "AIG"
   },
   {
+   "changePct": 2.1477,
+   "group": "nontech",
+   "industry": "Commercial & Residential Mortgage Finance",
+   "marketCap": 43171901657,
+   "name": "Rocket Companies",
+   "price": 15.22,
+   "sector": "Financials",
+   "symbol": "RKT"
+  },
+  {
    "changePct": -5.3971,
    "group": "nontech",
    "industry": "Construction & Engineering",
@@ -2850,6 +2860,16 @@
    "price": 134.47,
    "sector": "Financials",
    "symbol": "HIG"
+  },
+  {
+   "changePct": 1.8295,
+   "group": "nontech",
+   "industry": "Household Appliances",
+   "marketCap": 37083625010,
+   "name": "SharkNinja",
+   "price": 262.71,
+   "sector": "Consumer Discretionary",
+   "symbol": "SN"
   },
   {
    "changePct": -7.5788,
@@ -4812,16 +4832,6 @@
    "symbol": "CPT"
   },
   {
-   "changePct": 0.0,
-   "group": "nontech",
-   "industry": "Life Sciences Tools & Services",
-   "marketCap": 11463363066,
-   "name": "Bio-Techne",
-   "price": 72.99,
-   "sector": "Health Care",
-   "symbol": "TECH"
-  },
-  {
    "changePct": 1.6646,
    "group": "nontech",
    "industry": "Health Care Services",
@@ -4870,16 +4880,6 @@
    "price": 178.05,
    "sector": "Health Care",
    "symbol": "UHS"
-  },
-  {
-   "changePct": 0.0,
-   "group": "nontech",
-   "industry": "Independent Power Producers & Energy Traders",
-   "marketCap": 10732012456,
-   "name": "AES Corporation",
-   "price": 15.04,
-   "sector": "Utilities",
-   "symbol": "AES"
   },
   {
    "changePct": -0.8694,
@@ -5050,7 +5050,7 @@
      "changePct": -3.6629,
      "group": "tech",
      "industry": "Systems Software",
-     "marketCap": 3342795616800,
+     "marketCap": 3342150000000,
      "name": "Microsoft",
      "price": 450.0,
      "sector": "Information Technology",
@@ -5787,7 +5787,7 @@
      "symbol": "SWKS"
     }
    ],
-   "marketCap": 21952029454638,
+   "marketCap": 21951383837838,
    "sector": "Information Technology"
   },
   {
@@ -6421,6 +6421,16 @@
      "symbol": "AIG"
     },
     {
+     "changePct": 2.1477,
+     "group": "nontech",
+     "industry": "Commercial & Residential Mortgage Finance",
+     "marketCap": 43171901657,
+     "name": "Rocket Companies",
+     "price": 15.22,
+     "sector": "Financials",
+     "symbol": "RKT"
+    },
+    {
      "changePct": -0.134,
      "group": "nontech",
      "industry": "Life & Health Insurance",
@@ -6771,7 +6781,7 @@
      "symbol": "BRK-B"
     }
    ],
-   "marketCap": 7382729211474,
+   "marketCap": 7425901113131,
    "sector": "Financials"
   },
   {
@@ -7038,6 +7048,16 @@
      "symbol": "CCL"
     },
     {
+     "changePct": 1.8295,
+     "group": "nontech",
+     "industry": "Household Appliances",
+     "marketCap": 37083625010,
+     "name": "SharkNinja",
+     "price": 262.71,
+     "sector": "Consumer Discretionary",
+     "symbol": "SN"
+    },
+    {
      "changePct": 2.0833,
      "group": "nontech",
      "industry": "Hotels, Resorts & Cruise Lines",
@@ -7248,7 +7268,7 @@
      "symbol": "APTV"
     }
    ],
-   "marketCap": 7058583100062,
+   "marketCap": 7095666725072,
    "sector": "Consumer Discretionary"
   },
   {
@@ -7795,16 +7815,6 @@
      "symbol": "COO"
     },
     {
-     "changePct": 0.0,
-     "group": "nontech",
-     "industry": "Life Sciences Tools & Services",
-     "marketCap": 11463363066,
-     "name": "Bio-Techne",
-     "price": 72.99,
-     "sector": "Health Care",
-     "symbol": "TECH"
-    },
-    {
      "changePct": 1.6646,
      "group": "nontech",
      "industry": "Health Care Services",
@@ -7855,7 +7865,7 @@
      "symbol": "PODD"
     }
    ],
-   "marketCap": 7020876903016,
+   "marketCap": 7009413539950,
    "sector": "Health Care"
   },
   {
@@ -9551,19 +9561,9 @@
      "price": 105.32,
      "sector": "Utilities",
      "symbol": "PNW"
-    },
-    {
-     "changePct": 0.0,
-     "group": "nontech",
-     "industry": "Independent Power Producers & Energy Traders",
-     "marketCap": 10732012456,
-     "name": "AES Corporation",
-     "price": 15.04,
-     "sector": "Utilities",
-     "symbol": "AES"
     }
    ],
-   "marketCap": 1414521988756,
+   "marketCap": 1403789976300,
    "sector": "Utilities"
   },
   {
@@ -10122,5 +10122,5 @@
   }
  ],
  "source": "wikipedia(GICS) + yahoo(spark, timeseries)",
- "updated": "2026-12-07T00:19:41Z"
+ "updated": "2026-12-07T09:01:45Z"
 }
